@@ -1,3 +1,10 @@
-q 0 1 r q
-q 1 0 r q
-p 1 0 r p
+0 * * * to_end_of_x
+
+to_end_of_x * * r to_end_of_x
+to_end_of_x # * l read_end
+
+read_end 0 z r read_end_z
+read_end 1 o r read_end_o
+
+read_end_z * * r read_end_z
+read_end_z # 
